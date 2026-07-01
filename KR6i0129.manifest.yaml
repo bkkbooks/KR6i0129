@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6i0129/v1
+canonical_location: https://kanripo.org/bkk/KR6i0129/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛為阿支羅迦葉自化作苦經
+  identifiers:
+    alt_id:
+    - T14n0499
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0499.xml
+    old_id: T14n0499
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0129_000.yaml, hash: 'sha256:f113e122e2cce7931b1a224e49472f27838ccb86c685aa611b61ae4901c28501'}
+  - {seq: 1, filename: KR6i0129_001.yaml, hash: 'sha256:0d433ef4f078eb7ff926464eebca822520574e6bccf0c43e86c1dafdb3b69bb6'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0129_001.markers.yaml, hash: 'sha256:adb0b84d2b5a4384ea93752d044e46913a0486df0ee34ae1ce99a031dd37ff78'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0129_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 770
+  label: 佛為阿支羅迦葉自化作苦經
+  type: juan
+  level: 1
+hash: sha256:1aaa8e8924aaac09f24d2d8659954e7cfcc4168bf5cf34dc9c9b8dac11b2bc03
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T

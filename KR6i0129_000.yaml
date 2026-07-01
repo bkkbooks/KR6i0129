@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0129/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛為阿支羅迦葉自化作苦經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0499.xml
+    old_id: T14n0499
+hash: sha256:f113e122e2cce7931b1a224e49472f27838ccb86c685aa611b61ae4901c28501
