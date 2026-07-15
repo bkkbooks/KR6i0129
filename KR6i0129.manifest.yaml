@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0129/v1
 canonical_location: https://kanripo.org/bkk/KR6i0129/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛為阿支羅迦葉自化作苦經
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6i0129_000.yaml, hash: 'sha256:f113e122e2cce7931b1a224e49472f27838ccb86c685aa611b61ae4901c28501'}
-  - {seq: 1, filename: KR6i0129_001.yaml, hash: 'sha256:31f32318beb1a85dd15998427b90d47bd87f9e5e90c33a01ed2fbf9f07d6ff59'}
+  - {seq: 1, filename: KR6i0129_001.yaml, hash: 'sha256:12e8edb33defb2a4e59b75e18c1abdd20c6b9faa12dd728a54b27399777279ca'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0129_000.markers.yaml, hash: 'sha256:6fbbabcd6f9baa7875142a3a20c429f1a1e328ce41d8dd48825df99848bdd882'}
-  - {seq: 1, role: markers, filename: assets/KR6i0129_001.markers.yaml, hash: 'sha256:d15ecbf367864bd457ec12f71e83255e471f5f6a196e5f129c055c2afa55f026'}
+  - {seq: 1, role: markers, filename: assets/KR6i0129_001.markers.yaml, hash: 'sha256:5acb0a5c5c3763b055730d88610a49045a2b1256f1b7fc580b92202821a16b15'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 佛為阿支羅迦葉自化作苦經
   type: juan
   level: 1
-hash: sha256:0a25fa53be5adf630f0622cc56d0edeafda2401d4e341d96d8130789339f1880
+hash: sha256:a3772d74a990a1b06f764ad3348ff245e60b34c8e93dd614de5314a4841bd061
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
